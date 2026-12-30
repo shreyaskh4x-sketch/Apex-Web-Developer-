@@ -1,0 +1,411 @@
+{
+  "ownerPasswordHash": null,
+  "ownerPasswordUpdatedAt": null,
+  "storeInfo": {
+    "storeName": "Geetha Metals",
+    "announcement": "Direct UPI on PhonePe, Google Pay & Paytm · Same-day pickup in Malleshwaram",
+    "heroTitle": "Heirloom Metals from Malleshwaram",
+    "heroSubtitle": "Hand-cast brass temple lamps, pure hammered copper water vessels, kansa bronze urulis, and heavy-gauge stainless cookware built to pass down generations.",
+    "neighborhoodLine": "8th Cross, Malleshwaram · Bengaluru",
+    "address": "No. 42, 8th Cross Road, Near Sampige Main Road, Malleshwaram, Bengaluru 560003",
+    "phoneDisplay": "+91 96201 83101",
+    "email": "namaste@geethametals.in",
+    "hours": "Daily 10:00 AM – 9:00 PM",
+    "upiId": "9620183101@ybl",
+    "upiPayeeName": "Geetha Metals",
+    "storyTitle": "Four Decades of Forged Craft on 8th Cross",
+    "storyBody": "Since opening our shutters in Malleshwaram, Geetha Metals has partnered directly with Kumbakonam temple casters, Moradabad hammering workshops, and Kerala kansa artisans. Every vessel is weighed, ring-tested, and inspected for food-grade lead-free purity before it reaches your kitchen or pooja altar.",
+    "storyHighlight": "Complimentary kalai (tin-lining) inspection and lifetime brass polishing guidance with every purchase.",
+    "freeDeliveryThreshold": 2500,
+    "deliveryFee": 149
+  },
+  "products": [
+    {
+      "id": "gm-kamakshi-lamp",
+      "sku": "GM-BRS-101",
+      "name": "Antique Brass Kamakshi Vilakku",
+      "category": "Pooja & Lamps",
+      "metal": "antique",
+      "modelPreset": "lamp",
+      "price": 2850,
+      "compareAtPrice": 3400,
+      "stock": 18,
+      "weightGrams": 780,
+      "gauge": "Sand-Cast Solid Brass",
+      "dimensions": "18 cm H × 11 cm W",
+      "description": "Traditional five-wick Kamakshi Amman oil lamp cast in heavy solid brass with carved prabhavali arch and stepped lotus pedestal. Ideal for daily morning pooja, Ugadi, and Deepavali altars.",
+      "careNote": "Clean with mild tamarind or pitambari paste, rinse well, and wipe immediately with a soft cotton cloth.",
+      "imageUrl": "/src/assets/images/brass_kamakshi_lamp_1798557516383.jpg",
+      "photos": [
+        {
+          "id": "ph-lamp-1",
+          "url": "/src/assets/images/brass_kamakshi_lamp_1798557516383.jpg",
+          "title": "Standard Altar Edition (18 cm)",
+          "detail": "Antique matte finish · 780 g solid cast brass",
+          "price": 2850
+        },
+        {
+          "id": "ph-lamp-2",
+          "url": "/src/assets/images/brass_pooja_thali_1798557517477.jpg",
+          "title": "Paired with Pooja Thali Styling",
+          "detail": "Complete festive combo available in store",
+          "price": 4950
+        }
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "label": "Compact (14 cm)",
+          "price": 1950,
+          "weightGrams": 520,
+          "dimensions": "14 cm H × 9 cm W"
+        },
+        {
+          "label": "Standard (18 cm)",
+          "price": 2850,
+          "weightGrams": 780,
+          "dimensions": "18 cm H × 11 cm W"
+        },
+        {
+          "label": "Temple (25 cm)",
+          "price": 4950,
+          "weightGrams": 1480,
+          "dimensions": "25 cm H × 15 cm W"
+        }
+      ],
+      "updatedAt": "2026-12-29T15:25:06.145Z"
+    },
+    {
+      "id": "gm-copper-kalash",
+      "sku": "GM-COP-204",
+      "name": "Hand-Hammered Pure Copper Kalash",
+      "category": "Copper",
+      "metal": "copper",
+      "modelPreset": "kalash",
+      "price": 1650,
+      "compareAtPrice": 1990,
+      "stock": 26,
+      "weightGrams": 540,
+      "gauge": "22 Gauge · 99.7% Copper",
+      "dimensions": "15 cm H × 13 cm Ø (1.2 L)",
+      "description": "Artisan-dimpled pure copper water vessel with rolled lip and fitted domed lid. Hand-hammered by third-generation coppersmiths to keep drinking water naturally cool.",
+      "careNote": "Store water overnight for morning use. Restore lustre with lemon juice and a pinch of rock salt.",
+      "imageUrl": "/src/assets/images/copper_water_kalash_1798557515673.jpg",
+      "photos": [
+        {
+          "id": "ph-kalash-1",
+          "url": "/src/assets/images/copper_water_kalash_1798557515673.jpg",
+          "title": "Classic Hammered Finish (1.2 L)",
+          "detail": "Includes snug domed copper lid with turned knob",
+          "price": 1650
+        }
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "label": "Small (750 ml)",
+          "price": 1180,
+          "weightGrams": 380,
+          "dimensions": "12 cm H × 11 cm Ø"
+        },
+        {
+          "label": "Classic (1.2 L)",
+          "price": 1650,
+          "weightGrams": 540,
+          "dimensions": "15 cm H × 13 cm Ø"
+        },
+        {
+          "label": "Family (2.0 L)",
+          "price": 2590,
+          "weightGrams": 820,
+          "dimensions": "19 cm H × 16 cm Ø"
+        }
+      ],
+      "updatedAt": "2026-12-29T15:25:06.145Z"
+    },
+    {
+      "id": "gm-kansa-uruli",
+      "sku": "GM-KNZ-309",
+      "name": "Heritage Kansa Bronze Uruli",
+      "category": "Bronze & Kansa",
+      "metal": "bronze",
+      "modelPreset": "uruli",
+      "price": 4400,
+      "compareAtPrice": 5200,
+      "stock": 11,
+      "weightGrams": 1850,
+      "gauge": "Heavy Cast Bell Metal (78:22)",
+      "dimensions": "28 cm Ø × 9 cm H",
+      "description": "Wide hammered kansa uruli bowl with gracefully arched side handles and resonant rim. Favored as an entryway water vessel for floating jasmine blossoms and festive brass diyas.",
+      "careNote": "Hand-wash with warm water and soft soap. Dry fully after emptying water to develop an authentic warm patina.",
+      "imageUrl": "/src/assets/images/kansa_bronze_uruli_1798557516990.jpg",
+      "photos": [
+        {
+          "id": "ph-uruli-1",
+          "url": "/src/assets/images/kansa_bronze_uruli_1798557516990.jpg",
+          "title": "Centerpiece Uruli (28 cm Ø)",
+          "detail": "78:22 pure bell-metal kansa alloy · 1.85 kg",
+          "price": 4400
+        }
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "label": "Accent (22 cm Ø)",
+          "price": 3150,
+          "weightGrams": 1200,
+          "dimensions": "22 cm Ø × 8 cm H"
+        },
+        {
+          "label": "Centerpiece (28 cm Ø)",
+          "price": 4400,
+          "weightGrams": 1850,
+          "dimensions": "28 cm Ø × 9 cm H"
+        },
+        {
+          "label": "Grand Foyer (36 cm Ø)",
+          "price": 7200,
+          "weightGrams": 3100,
+          "dimensions": "36 cm Ø × 11 cm H"
+        }
+      ],
+      "updatedAt": "2026-12-29T15:25:06.145Z"
+    },
+    {
+      "id": "gm-davara-set",
+      "sku": "GM-STL-412",
+      "name": "Filter Coffee Davara & Tumbler Set",
+      "category": "Steel & Cookware",
+      "metal": "steel",
+      "modelPreset": "davara",
+      "price": 890,
+      "compareAtPrice": 1100,
+      "stock": 42,
+      "weightGrams": 460,
+      "gauge": "304 Food-Grade Stainless + Brass Tray",
+      "dimensions": "Set of 2 Tumblers & Davaras (150 ml)",
+      "description": "Malleshwaram morning classic: mirror-finished heavy-gauge 304 stainless steel davara and tumbler pair with wide cooling rim for frothy degree filter coffee.",
+      "careNote": "Dishwasher safe for steel components. Wipe brass serving tray dry to preserve satin glow.",
+      "imageUrl": "/src/assets/images/steel_davara_tumbler_1798557516948.jpg",
+      "photos": [
+        {
+          "id": "ph-davara-1",
+          "url": "/src/assets/images/steel_davara_tumbler_1798557516948.jpg",
+          "title": "Steel Pair with Brass Tray",
+          "detail": "Heavy-gauge 304 steel · 150 ml each",
+          "price": 890
+        }
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "label": "Pair (2 Sets)",
+          "price": 890,
+          "weightGrams": 460,
+          "dimensions": "150 ml each"
+        },
+        {
+          "label": "Family (4 Sets)",
+          "price": 1680,
+          "weightGrams": 920,
+          "dimensions": "150 ml each"
+        },
+        {
+          "label": "Pure Brass Pair",
+          "price": 1490,
+          "weightGrams": 540,
+          "dimensions": "150 ml each (tin-lined)"
+        }
+      ],
+      "updatedAt": "2026-12-29T15:25:06.145Z"
+    },
+    {
+      "id": "gm-pooja-thali",
+      "sku": "GM-BRS-508",
+      "name": "Engraved Brass Pooja Thali Set",
+      "category": "Brassware",
+      "metal": "brass",
+      "modelPreset": "thali",
+      "price": 2350,
+      "compareAtPrice": 2800,
+      "stock": 19,
+      "weightGrams": 920,
+      "gauge": "18 Gauge Embossed Sheet Brass",
+      "dimensions": "26 cm Ø Plate · 5-Piece Ensemble",
+      "description": "Complete five-piece South Indian pooja ensemble featuring an embossed floral brass thali, turned Nandi bell, footed oil diya, and twin kumkum-haldi bowls with micro spoons.",
+      "careNote": "Avoid harsh abrasives on engraved borders. Buff gently with a dry microfiber cloth.",
+      "imageUrl": "/src/assets/images/brass_pooja_thali_1798557517477.jpg",
+      "photos": [
+        {
+          "id": "ph-thali-1",
+          "url": "/src/assets/images/brass_pooja_thali_1798557517477.jpg",
+          "title": "5-Piece Heritage Thali",
+          "detail": "Includes plate, Nandi bell, diya & 2 kumkum bowls",
+          "price": 2350
+        }
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "label": "Essential (22 cm Ø)",
+          "price": 1850,
+          "weightGrams": 680,
+          "dimensions": "22 cm Ø · 5 pcs"
+        },
+        {
+          "label": "Heritage (26 cm Ø)",
+          "price": 2350,
+          "weightGrams": 920,
+          "dimensions": "26 cm Ø · 5 pcs"
+        },
+        {
+          "label": "Wedding Gift Box (30 cm Ø)",
+          "price": 3250,
+          "weightGrams": 1320,
+          "dimensions": "30 cm Ø · 7 pcs"
+        }
+      ],
+      "updatedAt": "2026-12-29T15:25:06.145Z"
+    },
+    {
+      "id": "gm-standing-deepam",
+      "sku": "GM-BRS-615",
+      "name": "Panchamuki Standing Kuthu Vilakku",
+      "category": "Pooja & Lamps",
+      "metal": "brass",
+      "modelPreset": "deepam",
+      "price": 5600,
+      "compareAtPrice": 6500,
+      "stock": 7,
+      "weightGrams": 2650,
+      "gauge": "Threaded Solid Cast Brass",
+      "dimensions": "46 cm H × 16 cm Base Ø",
+      "description": "Modular five-wick standing oil lamp with precision-threaded brass stem, flared lotus base, deep oil reservoir, and classic bud finial. Disassembles cleanly for compact storage.",
+      "careNote": "Wipe oil residue after use with warm soapy water. Keep brass threads lightly oiled annually.",
+      "imageUrl": "/src/assets/images/brass_kamakshi_lamp_1798557516383.jpg",
+      "photos": [
+        {
+          "id": "ph-deepam-1",
+          "url": "/src/assets/images/brass_kamakshi_lamp_1798557516383.jpg",
+          "title": "18 Inch Standing Lamp",
+          "detail": "Modular threaded 3-part brass construction",
+          "price": 5600
+        }
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "label": "14 Inch (36 cm)",
+          "price": 3950,
+          "weightGrams": 1850,
+          "dimensions": "36 cm H × 13 cm Base"
+        },
+        {
+          "label": "18 Inch (46 cm)",
+          "price": 5600,
+          "weightGrams": 2650,
+          "dimensions": "46 cm H × 16 cm Base"
+        },
+        {
+          "label": "24 Inch (61 cm)",
+          "price": 8900,
+          "weightGrams": 4200,
+          "dimensions": "61 cm H × 20 cm Base"
+        }
+      ],
+      "updatedAt": "2026-12-29T15:25:06.145Z"
+    },
+    {
+      "id": "gm-brass-lagan",
+      "sku": "GM-BRS-702",
+      "name": "Tin-Lined Brass Lagan Handi",
+      "category": "Brassware",
+      "metal": "brass",
+      "modelPreset": "pot",
+      "price": 3890,
+      "compareAtPrice": 4500,
+      "stock": 9,
+      "weightGrams": 2100,
+      "gauge": "Heavy Forged Brass · Pure Kalai Lining",
+      "dimensions": "24 cm Ø × 12 cm H (3.0 L)",
+      "description": "Slow-cooking brass lagan handi hand-lined inside with pure food-grade tin (kalai) for authentic aromatic bisibelebath, payasam, and festive biryani.",
+      "careNote": "Use wooden or silicone ladles only. Never dry-heat above medium flame without oil or liquid.",
+      "imageUrl": "/src/assets/images/malleshwaram_metal_craft_1798557518551.jpg",
+      "photos": [
+        {
+          "id": "ph-lagan-1",
+          "url": "/src/assets/images/malleshwaram_metal_craft_1798557518551.jpg",
+          "title": "Hand-Lined Kalai Brass Handi (3.0 L)",
+          "detail": "Artisan-finished heavy gauge base",
+          "price": 3890
+        }
+      ],
+      "featured": false,
+      "variants": [
+        {
+          "label": "2.0 Litre (20 cm)",
+          "price": 2950,
+          "weightGrams": 1550,
+          "dimensions": "20 cm Ø × 10 cm H"
+        },
+        {
+          "label": "3.0 Litre (24 cm)",
+          "price": 3890,
+          "weightGrams": 2100,
+          "dimensions": "24 cm Ø × 12 cm H"
+        },
+        {
+          "label": "5.0 Litre (28 cm)",
+          "price": 5850,
+          "weightGrams": 3200,
+          "dimensions": "28 cm Ø × 14 cm H"
+        }
+      ],
+      "updatedAt": "2026-12-29T15:25:06.145Z"
+    },
+    {
+      "id": "gm-dhoop-burner",
+      "sku": "GM-KNZ-811",
+      "name": "Temple Brass Dhoop & Loban Stand",
+      "category": "Pooja & Lamps",
+      "metal": "antique",
+      "modelPreset": "incense",
+      "price": 1290,
+      "compareAtPrice": 1550,
+      "stock": 23,
+      "weightGrams": 490,
+      "gauge": "Cast Antique Finish Brass",
+      "dimensions": "14 cm H × 10 cm Ø",
+      "description": "Ventilated temple dhoop burner with cool-grip brass ring handle and footed ash saucer. Releases gentle trails of sambrani and frankincense evenly.",
+      "careNote": "Empty cooled ash after each use. Wipe outer perforations with a dry brush.",
+      "imageUrl": "/src/assets/images/brass_pooja_thali_1798557517477.jpg",
+      "photos": [
+        {
+          "id": "ph-dhoop-1",
+          "url": "/src/assets/images/brass_pooja_thali_1798557517477.jpg",
+          "title": "Classic Dhoop Burner (14 cm)",
+          "detail": "Cool-grip ring handle · antique finish",
+          "price": 1290
+        }
+      ],
+      "featured": false,
+      "variants": [
+        {
+          "label": "Compact (11 cm)",
+          "price": 950,
+          "weightGrams": 340,
+          "dimensions": "11 cm H × 8 cm Ø"
+        },
+        {
+          "label": "Classic (14 cm)",
+          "price": 1290,
+          "weightGrams": 490,
+          "dimensions": "14 cm H × 10 cm Ø"
+        }
+      ],
+      "updatedAt": "2026-12-29T15:25:06.145Z"
+    }
+  ],
+  "orders": [],
+  "nextOrderSeq": 1041
+}

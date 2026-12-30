@@ -1,0 +1,335 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #141418;
+  --color-surface: #1b1b21;
+  --color-surface-elevated: #22222a;
+  --color-hairline: #2e2e38;
+  --color-ivory: #f5f2eb;
+  --color-muted: #a7a29a;
+  --color-gold: #d4a84f;
+  --color-gold-hover: #e3ba68;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #0d0d13;
+    color: #f5f2eb;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #d4a84f;
+    outline-offset: 2px;
+  }
+}
+
+/* Scrolling Black-and-Gold Marquee Banner */
+@keyframes gm-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.gm-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: gm-marquee 28s linear infinite;
+}
+
+.gm-marquee-wrap:hover .gm-marquee-track {
+  animation-play-state: paused;
+}
+
+/* TRUE 3D WEBSITE VISUAL SYSTEM */
+.gm-perspective {
+  perspective: 1100px;
+}
+
+/* 3D Extruded Metallic Heading Text */
+.gm-text-3d {
+  text-shadow:
+    0 1px 0 rgba(212, 168, 79, 0.45),
+    0 2px 0 rgba(120, 86, 28, 0.45),
+    0 4px 10px rgba(0, 0, 0, 0.75),
+    0 0 28px rgba(212, 168, 79, 0.25);
+}
+
+/* 3D Glassmorphic Card Depth (beveled gold rim + deep floating shadow) */
+.gm-card-3d {
+  box-shadow:
+    0 18px 38px -16px rgba(0, 0, 0, 0.85),
+    0 1px 0 0 rgba(240, 201, 111, 0.34) inset,
+    0 -1px 0 0 rgba(0, 0, 0, 0.55) inset,
+    0 0 0 1px rgba(212, 168, 79, 0.14);
+}
+
+/* 3D Tactile Extruded Gold Button */
+.gm-btn-3d {
+  box-shadow:
+    0 4px 0 0 #8a641c,
+    0 10px 22px -6px rgba(212, 168, 79, 0.45);
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 160ms ease;
+}
+
+.gm-btn-3d:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow:
+    0 5px 0 0 #8a641c,
+    0 14px 26px -6px rgba(227, 186, 104, 0.58);
+}
+
+.gm-btn-3d:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    0 1px 0 0 #8a641c,
+    0 4px 10px -4px rgba(212, 168, 79, 0.35);
+}
+
+/* CSS 3D Rotating Cube / Gem Accent */
+.gm-cube-scene {
+  width: 38px;
+  height: 38px;
+  perspective: 320px;
+}
+
+.gm-cube-3d {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  animation: gm-cube-spin 11s linear infinite;
+}
+
+.gm-cube-face {
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid rgba(240, 201, 111, 0.78);
+  background: linear-gradient(135deg, rgba(212, 168, 79, 0.22), rgba(20, 20, 28, 0.3));
+  box-shadow: 0 0 12px rgba(212, 168, 79, 0.2) inset;
+}
+
+.gm-cube-front { transform: translateZ(19px); }
+.gm-cube-back { transform: rotateY(180deg) translateZ(19px); }
+.gm-cube-right { transform: rotateY(90deg) translateZ(19px); }
+.gm-cube-left { transform: rotateY(-90deg) translateZ(19px); }
+.gm-cube-top { transform: rotateX(90deg) translateZ(19px); }
+.gm-cube-bottom { transform: rotateX(-90deg) translateZ(19px); }
+
+@keyframes gm-cube-spin {
+  0% { transform: rotateX(-22deg) rotateY(0deg); }
+  100% { transform: rotateX(338deg) rotateY(360deg); }
+}
+
+/* Receding 3D Perspective Grid Floor Fallback */
+.gm-grid-floor-3d {
+  position: absolute;
+  left: -50%;
+  right: -50%;
+  bottom: -18%;
+  height: 62%;
+  background-image:
+    linear-gradient(to right, rgba(212, 168, 79, 0.24) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 168, 79, 0.22) 1px, transparent 1px);
+  background-size: 48px 48px;
+  transform: perspective(500px) rotateX(68deg);
+  animation: gm-grid-scroll 10s linear infinite;
+}
+
+@keyframes gm-grid-scroll {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 48px; }
+}
+
+@keyframes gm-float-3d {
+  0%,
+  100% {
+    transform: perspective(900px) translate3d(0, 0, 0) rotateX(18deg) rotateY(-20deg) rotateZ(0deg);
+  }
+  50% {
+    transform: perspective(900px) translate3d(0, -14px, 22px) rotateX(-14deg) rotateY(24deg) rotateZ(10deg);
+  }
+}
+
+@keyframes gm-float-3d-slow {
+  0%,
+  100% {
+    transform: perspective(900px) translate3d(0, 0, 0) rotateX(-16deg) rotateY(14deg);
+  }
+  50% {
+    transform: perspective(900px) translate3d(0, 14px, 16px) rotateX(20deg) rotateY(-26deg);
+  }
+}
+
+@keyframes gm-orb-spin {
+  0% {
+    transform: rotateX(66deg) rotateY(0deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(66deg) rotateY(360deg) rotateZ(180deg);
+  }
+}
+
+@keyframes gm-orb-spin-rev {
+  0% {
+    transform: rotateX(56deg) rotateY(360deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(56deg) rotateY(0deg) rotateZ(-180deg);
+  }
+}
+
+@keyframes gm-gold-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes gm-diamond-pulse {
+  0%,
+  100% {
+    transform: rotate(45deg) scale(1);
+    opacity: 0.78;
+  }
+  50% {
+    transform: rotate(45deg) scale(1.28);
+    opacity: 1;
+  }
+}
+
+.gm-float-3d {
+  animation: gm-float-3d 8.5s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.gm-float-3d-slow {
+  animation: gm-float-3d-slow 11.5s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.gm-orb-ring {
+  animation: gm-orb-spin 16s linear infinite;
+  transform-style: preserve-3d;
+}
+
+.gm-orb-ring-rev {
+  animation: gm-orb-spin-rev 20s linear infinite;
+  transform-style: preserve-3d;
+}
+
+.gm-gold-shimmer-line {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 168, 79, 0.3) 20%,
+    rgba(240, 201, 111, 0.95) 50%,
+    rgba(212, 168, 79, 0.3) 80%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: gm-gold-shimmer 4.5s linear infinite;
+}
+
+.gm-diamond-pulse {
+  animation: gm-diamond-pulse 2.8s ease-in-out infinite;
+}
+
+/* Scroll-triggered 3D perspective lift */
+.gm-reveal-3d {
+  opacity: 0;
+  transform: perspective(1050px) rotateX(11deg) translate3d(0, 26px, -22px);
+  transition:
+    opacity 540ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 640ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.gm-reveal-3d.is-visible {
+  opacity: 1;
+  transform: perspective(1050px) rotateX(0deg) translate3d(0, 0, 0);
+}
+
+/* Smooth Drawer & Modal Enter Transitions */
+@keyframes gm-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes gm-slide-right {
+  from { transform: translate3d(100%, 0, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes gm-slide-left {
+  from { transform: translate3d(-100%, 0, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes gm-pop-in {
+  from {
+    opacity: 0;
+    transform: perspective(1200px) translate3d(0, 14px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1200px) translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.gm-animate-fade { animation: gm-fade-in 180ms cubic-bezier(0.16, 1, 0.3, 1); }
+.gm-animate-drawer-right { animation: gm-slide-right 240ms cubic-bezier(0.16, 1, 0.3, 1); }
+.gm-animate-drawer-left { animation: gm-slide-left 240ms cubic-bezier(0.16, 1, 0.3, 1); }
+.gm-animate-pop { animation: gm-pop-in 220ms cubic-bezier(0.16, 1, 0.3, 1); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .gm-marquee-track,
+  .gm-float-3d,
+  .gm-float-3d-slow,
+  .gm-orb-ring,
+  .gm-orb-ring-rev,
+  .gm-cube-3d,
+  .gm-grid-floor-3d,
+  .gm-gold-shimmer-line,
+  .gm-diamond-pulse {
+    animation: none;
+  }
+  .gm-reveal-3d {
+    opacity: 1;
+    transform: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Geetha Metals",
+  "description": "Interactive 3D e-commerce storefront for Geetha Metals, Malleshwaram — handcrafted brass, copper, kansa bronze, and stainless steel vessels with owner login and OTP password reset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
